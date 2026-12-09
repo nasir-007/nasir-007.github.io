@@ -1,0 +1,15 @@
+{
+  "name": "nasir-007-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --port=3000 --host=0.0.0.0",
+    "lint": "node -e \"import('fs').then(fs => { if (!fs.existsSync('index.html')) process.exit(1); })\""
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
