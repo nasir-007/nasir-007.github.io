@@ -1,22 +1,12 @@
-# nasir-007.github.io
+# Md. Nasir Uddin: portfolio
 
-Official academic and research portfolio of **Md. Nasir Uddin** — B.Sc. Candidate in Computer Science & Engineering at Khwaja Yunus Ali University (KYAU) and first author in *IEEE Access*.
+Live site: https://nasir-007.github.io
 
-## Live Site
-- **URL**: https://nasir-007.github.io
+This repository holds generated output only (static HTML, CSS and two small scripts). Do not edit the files by hand: the next build overwrites them. The content comes from a private source repository, and only an allowlist of confirmed, public-safe fields is published (no phone number, no street address, no private notes).
 
-## Structure
-- `index.html` — Complete standalone single-page interactive academic dashboard (internal CSS & JS, zero runtime build step required for GitHub Pages).
-- `src/assets/images/nasir_portrait.jpg` — Official portrait photo loaded via relative path.
-- `src/assets/Md_Nasir_Uddin_CV.pdf` — Downloadable Curriculum Vitae (PDF).
-- `.nojekyll` — Enables fast, direct static hosting on GitHub Pages.
-- `404.html` — Automatic fallback redirect to the portfolio root.
+- No tracking, no analytics and no third-party requests; system fonts only.
+- A Content Security Policy limits the page to its own files.
+- The e-mail address is assembled in the browser and is not in the page source as plain text.
+- One responsive page; the light or dark theme follows the system setting until the visitor chooses.
 
-## Deploying on GitHub Pages
-1. Push this repository to `https://github.com/nasir-007/nasir-007.github.io`.
-2. Open **Settings → Pages** in GitHub.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose branch **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Your site will be live at `https://nasir-007.github.io` within a minute.
-
-## Updating Portfolio Content
-All profile details, publications, active research, technical projects, research interests, certifications, education, skills, awards, and social links are centralized inside the `PORTFOLIO_DATA` object in `index.html`.
+Use the links on the site to get in touch.
