@@ -253,7 +253,7 @@ footer { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
 @media (max-width: 960px) {
   .shell { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; height: auto; overflow: visible; border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 20px 20px; gap: 18px; }
-  .who { flex-direction: row; align-items: center; gap: 16px; }
+  .who { flex-direction: row; align-items: flex-start; gap: 16px; }
   .avatar, .monogram { width: 84px; height: 84px; border-radius: 22px; flex: none; }
   .side h1 { font-size: 1.45rem; }
   .facts dd { text-align: left; }
