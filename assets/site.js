@@ -114,6 +114,23 @@
     });
   }
 
+  /* Reading progress: a thin strip under the top bar (the viridis colour map, as in scientific figures). */
+  var prog = document.querySelector('.progress span');
+  if (prog) {
+    var queued = false;
+    var paintProgress = function () {
+      queued = false;
+      var max = root.scrollHeight - window.innerHeight;
+      var p = max > 0 ? Math.min(1, Math.max(0, window.pageYOffset / max)) : 0;
+      prog.style.width = (p * 100).toFixed(2) + '%';
+    };
+    window.addEventListener('scroll', function () {
+      if (!queued) { queued = true; window.requestAnimationFrame(paintProgress); }
+    }, { passive: true });
+    window.addEventListener('resize', paintProgress);
+    paintProgress();
+  }
+
   /* Back-to-top button: appears after the first screens of a long page. */
   var top = document.querySelector('.to-top');
   if (top) {
@@ -126,7 +143,7 @@
     toggleTop();
     top.addEventListener('click', function () {
       window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
-      var name = document.querySelector('.side h1');       // keyboard users continue from the top of the page
+      var name = document.querySelector('.hero h1');       // keyboard users continue from the top of the page
       if (name) name.focus({ preventScroll: true });
     });
   }
